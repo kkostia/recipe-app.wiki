@@ -11,8 +11,10 @@ Recipe Finder is a application for PC, Android and iOS that allows users to sear
 - Browse recipes with the same ingredient
 
 ## Getting Started
+!YOU HAVE TO USE LATEST VERSION OF ANGULAR AND IONIC TO USE THIS APP!
 ### Installation
-1. Copy the repository to your PC
+1. Copy the repository to your PC using "git clone https://github.com/kkostia/recipe-app.git"
+2. Use "npm install" in terminal
 2. Launch the application using "ionic serve" in terminal
 3. You can start using the app immediately
 
